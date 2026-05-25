@@ -1,0 +1,99 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --radio-tarjeta: 5px;
+  --bordes: 5px;
+  --sombra: 6px 6px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+
+.tarjetas {
+  display: flex;
+  flex-direction: row;         
+  justify-content: center;                
+}
+
+
+.tarjeta1,
+.tarjeta2,
+.tarjeta3 {
+  width: 300px;
+  min-height: 400px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--radio-tarjeta);
+  box-shadow: var(--sombra);
+  color: white;
+  transition: 0.5s;
+  margin: 10px;
+}
+
+.tarjeta1 {
+  background: linear-gradient(135deg, #63b4ff 25%, #0051c2 100%);
+}
+
+.tarjeta2 {
+  background: linear-gradient(85deg, #ffd900 25%, #ffe9b8 100%);
+}
+.tarjeta3 {
+  background: linear-gradient(135deg, #00ff0d 25%, #8fffa1 100%);
+}
+
+.pepsi,
+.oso,
+.balon {
+  width: 70%;
+  height: auto;
+  border-radius: var(--bordes);
+  background-color: white;
+  margin: 0.5rem 0;
+}
+
+.tarjeta1 p,
+.tarjeta2 p,
+.tarjeta3 p {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.2rem;
+  color: white;
+  text-align: center;
+}
+
+.btn1 {
+  margin-top: auto; 
+  padding: 0.5rem 1rem;
+  border-radius: var(--bordes);
+  border: 1px solid white;
+  background-color: black;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.tarjeta1:hover,
+.tarjeta2:hover,
+.tarjeta3:hover {
+  cursor: pointer;
+  transform: translateY(-10px);
+}
+
+.btn1:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  background-color: lightgray;
+  color: black;
+}
