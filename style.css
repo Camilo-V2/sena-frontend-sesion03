@@ -44,14 +44,14 @@ body {
 }
 
 .tarjeta1 {
-  background: linear-gradient(135deg, #63b4ff 25%, #0051c2 100%);
+  background: linear-gradient(135deg, #67b5fd 25%, #0058d3 100%);
 }
 
 .tarjeta2 {
-  background: linear-gradient(85deg, #ffd900 25%, #ffe9b8 100%);
+  background: linear-gradient(85deg, #fdd90a 25%, #fce3ae 100%);
 }
 .tarjeta3 {
-  background: linear-gradient(135deg, #00ff0d 25%, #8fffa1 100%);
+  background: linear-gradient(135deg, #08ff14 25%, #85fd99 100%);
 }
 
 .pepsi,
